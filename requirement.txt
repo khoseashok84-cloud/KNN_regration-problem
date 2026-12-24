@@ -1,5 +1,6 @@
-Flask
-gunicorn
-scikit-learn
+flask
 numpy
 pandas
+scikit-learn
+joblib
+gunicorn
